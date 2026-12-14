@@ -5,13 +5,13 @@ A full-stack online store for a clothing brand, built with plain **PHP, MySQL an
 This started as a freshman-year college project and was rebuilt from scratch as a portfolio piece: real accounts, saved addresses, order tracking, a manual GCash/COD payment flow, and a back office.
 
 
-> | Storefront | Product page | Checkout |
-> |---|---|---|
-> | `![Shop](docs/screenshots/shop.png)` | `![Product](docs/screenshots/product.png)` | `![Checkout](docs/screenshots/checkout.png)` |
->
-> | Account | Admin dashboard | Admin orders |
-> |---|---|---|
-> | `![Account](docs/screenshots/account.png)` | `![Dashboard](docs/screenshots/admin-dashboard.png)` | `![Orders](docs/screenshots/admin-orders.png)` |
+| Storefront | Product page | Checkout |
+|---|---|---|
+| ![Shop](docs/screenshots/shop.png) | ![Product](docs/screenshots/product.png) | ![Checkout](docs/screenshots/checkout.png) |
+
+| Account | Admin dashboard | Admin orders |
+|---|---|---|
+| ![Account](docs/screenshots/account.png) | ![Dashboard](docs/screenshots/admin-dashboard.png) | ![Orders](docs/screenshots/admin-orders.png) |
 
 ---
 
