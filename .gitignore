@@ -1,0 +1,17 @@
+# Real database credentials (keep storefront_db_connect.example.php instead)
+storefront_db_connect.php
+
+# Sign-up codes written on localhost
+dev_codes.log
+
+# Files created while using the site: profile photos and private GCash receipts
+uploads/
+
+# Product photos added through the admin page (the demo photos in images/products stay committed)
+images/products/p[0-9]*-*.*
+
+# Editors / operating system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
