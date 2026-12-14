@@ -4,8 +4,7 @@ A full-stack online store for a clothing brand, built with plain **PHP, MySQL an
 
 This started as a freshman-year college project and was rebuilt from scratch as a portfolio piece: real accounts, saved addresses, order tracking, a manual GCash/COD payment flow, and a back office.
 
-> **Screenshots** — add yours to `docs/screenshots/` and link them here:
->
+
 > | Storefront | Product page | Checkout |
 > |---|---|---|
 > | `![Shop](docs/screenshots/shop.png)` | `![Product](docs/screenshots/product.png)` | `![Checkout](docs/screenshots/checkout.png)` |
