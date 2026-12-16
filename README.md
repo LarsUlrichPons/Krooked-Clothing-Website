@@ -1,153 +1,384 @@
 # KROOKED — Clothing Store
 
-A full-stack online store for a clothing brand, built with plain **PHP, MySQL and vanilla JavaScript** (no frameworks). It has a customer storefront and a separate admin area for managing products, orders and customers.
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Platform](https://img.shields.io/badge/Platform-Web-blue)
+![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
+![Backend](https://img.shields.io/badge/Backend-PHP%208.1-777BB4)
+![Database](https://img.shields.io/badge/Database-MySQL%20%7C%20MariaDB-4479A1)
 
-This started as a freshman-year college project and was rebuilt from scratch as a portfolio piece: real accounts, saved addresses, order tracking, a manual GCash/COD payment flow, and a back office.
+> **KROOKED** — A clothing e-commerce platform designed to provide a complete online shopping experience, from product discovery and checkout to order management and administration.
 
+KROOKED is a full-stack e-commerce application developed using **PHP, MySQL, HTML, CSS, and Vanilla JavaScript**, without relying on external frameworks.
 
-| Storefront | Product page | Checkout |
-|---|---|---|
+The platform features a customer-facing storefront and a dedicated administrative dashboard for managing products, orders, payments, and customer accounts.
+
+Originally developed as a freshman-year college project, KROOKED was later **rebuilt and enhanced from scratch as a portfolio project**, introducing improved functionality, account management, secure checkout processing, order tracking, and a comprehensive back-office system.
+
+---
+
+## Academic Background
+
+| Details | Description |
+|:---|:---|
+| Project Type | Academic Project |
+| Original Development | Freshman Year |
+| Current Version | Rebuilt from Scratch |
+| Platform | Web Application |
+| Status | Completed |
+
+KROOKED originated as a freshman-year college project and was later revisited and redeveloped into a more comprehensive full-stack e-commerce application.
+
+The redevelopment focused on strengthening the original concept through practical implementation of backend development, database management, authentication, transaction processing, security practices, and responsive user interface design.
+
+It also demonstrates the progression of programming and software development skills through the transformation of an earlier academic project into a more complete portfolio piece.
+
+---
+
+## Screenshots
+
+### Customer Storefront
+
+| Storefront | Product Page | Checkout |
+|:---:|:---:|:---:|
 | ![Shop](docs/screenshots/shop.png) | ![Product](docs/screenshots/product.png) | ![Checkout](docs/screenshots/checkout.png) |
 
-| Account | Admin dashboard | Admin orders |
-|---|---|---|
+### Customer Account & Administration
+
+| Account | Admin Dashboard | Admin Orders |
+|:---:|:---:|:---:|
 | ![Account](docs/screenshots/account.png) | ![Dashboard](docs/screenshots/admin-dashboard.png) | ![Orders](docs/screenshots/admin-orders.png) |
 
 ---
 
 ## Features
 
-### Storefront
-- Product grid with category filter, live search and a hover photo swap
-- Product page with photo gallery, color swatches, size picker and a clear stock message for the selected size
-- Cart that is saved in the browser (up to 10 of one item), with a pop-up for "added to cart", "maximum reached" and "out of stock"
-- Responsive design, with a bottom navigation bar on phones
+### Storefront & Product Catalog
 
-### Accounts
-- Sign up with a **6-digit e-mail code**, sign in, forgot password and reset
-- First-time **account setup** (name, phone, delivery address) that can be skipped
-- Account page: edit details, profile photo, saved addresses (with a default), change password, log out
-- **My Purchase** with status tabs: All, Pending, Preparing, Delivering, Completed, Cancelled; unpaid COD orders can be cancelled and the stock goes back
-- Clear pop-up notifications for sign in, sign out, saved changes and errors
+- **Product Catalog:** Browse clothing products with category filtering and live keyword search.
+- **Product Hover Effects:** Display alternative product images when hovering over product cards.
+- **Product Details:** View product galleries, available colors, sizes, pricing, and stock availability.
+- **Size-Based Inventory:** Display accurate stock information based on the selected product size.
+- **Shopping Cart:** Browser-based cart persistence using localStorage, with a maximum quantity of 10 per item.
+- **Cart Notifications:** Interactive notifications for successfully added items, maximum quantity reached, and out-of-stock products.
+- **Responsive Design:** Adaptive storefront layout with a dedicated bottom navigation bar for mobile devices.
 
-### Checkout and payment
-- 4-step checkout: address, courier, payment, review
-- The **default address is filled in automatically**, with a picker for other saved addresses
-- **Cash on Delivery** or **GCash** (QR code, reference number and a receipt screenshot that is stored privately)
-- Prices, stock and shipping fees are re-checked on the server; nothing the browser sends about money is trusted
+### Customer Accounts & Authentication
 
-### Admin (`/admin`)
-- **Dashboard:** revenue, orders, payments to review, pending orders, customers, a 7-day sales chart, best sellers, recent orders and a **low-stock alert** with quick restock
-- **Orders:** filter by status or "to review", view the GCash receipt, approve or reject payments, move orders to preparing, delivering and completed, cancel and restock
-- **Products:** add, edit and delete products with sizes, stock per size, colors and photo upload; quick "add stock"
-- **Customers:** search, see orders and spend, **lock or unlock** accounts (a locked account cannot sign in or order)
-- Separate admin sign-in, with its own CSS and JavaScript
+- **Email Verification:** Account registration using a six-digit email verification code.
+- **Authentication:** Sign in, forgot password, and password reset functionality.
+- **Account Setup:** Optional first-time account setup for personal information, contact number, and delivery address.
+- **Profile Management:** Update account details and upload profile photos.
+- **Address Management:** Save multiple delivery addresses and designate a default address.
+- **Password Management:** Change account passwords and securely manage sessions.
+- **Purchase History:** Dedicated My Purchase dashboard with order status filtering.
+- **Account Notifications:** Interactive notifications for authentication, profile updates, and errors.
+
+### Checkout & Payment
+
+- **Four-Step Checkout:** Structured checkout process covering delivery address, courier selection, payment method, and order review.
+- **Default Address Selection:** Automatically populate the customer's default delivery address.
+- **Multiple Payment Methods:**
+  - Cash on Delivery (COD)
+  - GCash through QR code payment
+- **GCash Payment Verification:** Submit payment reference numbers and receipt screenshots for manual administrator verification.
+- **Server-Side Validation:** Recheck product prices, stock availability, and shipping fees before processing orders.
+- **Order Cancellation:** Allow eligible unpaid COD orders to be cancelled, automatically restoring product inventory.
+
+### Admin Dashboard (`/admin`)
+
+- **Dashboard Overview:** Monitor revenue, total orders, pending orders, customers, and payments requiring review.
+- **Sales Analytics:** View a seven-day sales chart, best-selling products, and recent orders.
+- **Low-Stock Alerts:** Identify products with low inventory and quickly add stock.
+- **Order Management:** Filter orders by status and payment review requirements.
+- **Payment Verification:** View GCash receipt submissions and approve or reject payments.
+- **Order Processing:** Update order statuses from pending to preparing, delivering, and completed.
+- **Inventory Management:** Automatically restore stock when eligible orders are cancelled.
+- **Product Management:** Add, edit, and delete products, including product sizes, individual stock quantities, colors, and images.
+- **Customer Management:** Search customer accounts, review order history and spending, and lock or unlock accounts.
+- **Account Restrictions:** Locked customers cannot sign in or place orders.
+- **Separate Admin Interface:** Dedicated authentication, styling, and JavaScript for the administrative dashboard.
 
 ---
 
-## Tech stack
+## Tech Stack
 
-| Part | Technology |
-|---|---|
-| Backend | PHP 8.1+ (procedural, `mysqli` with prepared statements) |
-| Database | MySQL / MariaDB (InnoDB, foreign keys, JSON columns) |
-| Frontend | HTML, CSS, vanilla JavaScript (no build step, no libraries) |
-| Local server | XAMPP (Apache + MySQL) |
+| Layer | Technology |
+|:---|:---|
+| Backend | PHP 8.1+ |
+| Database | MySQL / MariaDB |
+| Database Connection | MySQLi with Prepared Statements |
+| Frontend | HTML5 |
+| Styling | CSS3 |
+| Client-Side Scripting | Vanilla JavaScript |
+| Local Development Environment | XAMPP |
+| Web Server | Apache |
+| Browser Storage | localStorage |
 
 ---
 
-## Getting started (XAMPP)
+## Getting Started
 
-**Requirements:** XAMPP with **PHP 8.1 or newer**.
+### Prerequisites
 
-1. **Copy the project** into your web folder, for example `C:\xampp\htdocs\krooked\`.
-2. **Start Apache and MySQL** in the XAMPP Control Panel.
-3. **Create the database:** open `http://localhost/phpmyadmin`, click **Import**, choose `schema.sql` and press **Go**. This creates the `krooked_storefront` database, all tables and demo data.
-4. **Set the database connection:** copy `storefront_db_connect.example.php` to `storefront_db_connect.php` and edit the values if yours differ (XAMPP's defaults are usually fine).
-5. **Open the store:** `http://localhost/krooked/`
-6. **Open the admin:** `http://localhost/krooked/admin/login.php`
+Make sure you have the following installed:
 
-### Demo accounts
+- [XAMPP](https://www.apachefriends.org/) with PHP 8.1 or newer
+- Apache Web Server
+- MySQL or MariaDB
+- A modern web browser
+- A code editor such as [Visual Studio Code](https://code.visualstudio.com/)
 
-| Role | E-mail | Password |
-|---|---|---|
-| Admin | `admin@krooked.local` | `Admin123!` |
-| Customer (has addresses and orders) | `demo@krooked.local` | `Customer123!` |
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/LarsUlrichPons/Krooked-Clothing-Website
+```
+
+Alternatively, download the repository and extract it into your XAMPP `htdocs` directory.
+
+### 2. Move the Project into XAMPP
+
+Place the project folder inside:
+
+```text
+C:\xampp\htdocs\Krooked-Clothing-Website\
+```
+
+### 3. Start Apache and MySQL
+
+Open the XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
+### 4. Create the Database
+
+1. Open `http://localhost/phpmyadmin`.
+2. Navigate to the Import tab.
+3. Select the project's `schema.sql` file.
+4. Click Go to import the database.
+
+This creates the `krooked_storefront` database, including its tables and demonstration data.
+
+### 5. Configure the Database Connection
+
+Copy:
+
+```text
+storefront_db_connect.example.php
+```
+
+Rename the copied file to:
+
+```text
+storefront_db_connect.php
+```
+
+Update the database credentials if necessary. The default XAMPP configuration should work for a standard local installation.
+
+### 6. Access the Application
+
+| Page | Local URL |
+|:---|:---|
+| Customer Storefront | http://localhost/krooked/ |
+| Admin Login | http://localhost/krooked/admin/login.php |
+| phpMyAdmin | http://localhost/phpmyadmin |
+
+---
+
+## Demo Accounts
+
+The project includes preconfigured accounts for testing the customer and administrative features.
+
+| Role | Email | Password |
+|:---|:---|:---|
+| Administrator | `admin@krooked.local` | `Admin123!` |
+| Customer (with addresses and orders) | `demo@krooked.local` | `Customer123!` |
 | Customer | `jamie@krooked.local` | `Customer123!` |
-| Locked customer (cannot sign in) | `locked@krooked.local` | `Customer123!` |
+| Locked Customer | `locked@krooked.local` | `Customer123!` |
 
-The demo data also includes seven sample orders in every status, so the dashboard has something to show right away. Two sizes are low on purpose to demonstrate the low-stock alert.
+The demonstration database also includes seven sample orders across different statuses to populate the administrative dashboard.
 
-### Sign-up codes on localhost
-There is no mail server on a local machine, so the 6-digit codes are written to **`dev_codes.log`** in the project folder instead of being e-mailed. Open that file, copy the newest code and type it in. (On a real domain the code path switches to e-mail; wire it to SMTP or an e-mail service first.)
+Two product sizes have intentionally low stock quantities to demonstrate the low-stock alert functionality.
 
-### Things you can adjust
-| Setting | Where |
-|---|---|
-| Courier prices | `SHIPPING_FEES` in `place_order.php` (and the radio buttons in `checkout.php`) |
-| Most of one item per order | `MAX_PER_ITEM` in `js/main.js` (and the check in `place_order.php`) |
-| Low-stock level | `LOW_STOCK_AT` in `admin/_lib.php` |
-| Brand name, links | top of `shared.php` |
+**Note:** These are demonstration credentials. Do not use them for a publicly accessible production deployment.
+
+### Local Email Verification
+
+Since a local XAMPP environment does not include a configured mail server, six-digit verification codes are written to:
+
+```text
+dev_codes.log
+```
+
+Open this file to retrieve the latest verification code during local testing.
+
+For production deployment, configure SMTP or an external email delivery service to send verification codes through email.
 
 ---
 
-## Project structure
+## Project Structure
 
-```
-├── index.php, shop.php, product.php, checkout.php   store pages
-├── account.php             customer account (profile, addresses, orders, setup)
-├── auth.php                sign up / sign in / codes / password reset (JSON endpoint)
-├── place_order.php         creates an order (server-side checks, stock, receipt)
-├── receipt.php             shows a GCash receipt only to its owner or an admin
-├── shared.php              page frame, product loading, helpers
-├── account_lib.php         profile, address and order helpers
+```text
+krooked/
+│
+├── index.php
+├── shop.php
+├── product.php
+├── checkout.php
+├── account.php
+│
+├── auth.php
+├── place_order.php
+├── receipt.php
+├── shared.php
+├── account_lib.php
+│
 ├── storefront_db_connect.example.php
-├── schema.sql              whole database + demo data
-├── css/style.css           storefront styles
-├── js/main.js              storefront scripts
-├── images/                 product and brand images
-├── uploads/                created automatically (profile photos, receipts)
+├── schema.sql
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── main.js
+│
+├── images/
+│   └── product and brand images
+│
+├── docs/
+│   └── screenshots/
+│       ├── shop.png
+│       ├── product.png
+│       ├── checkout.png
+│       ├── account.png
+│       ├── admin-dashboard.png
+│       └── admin-orders.png
+│
+├── uploads/
+│   └── profile photos and payment receipts
+│
 └── admin/
-    ├── login.php  index.php  orders.php  products.php  customers.php
-    ├── _layout.php  _lib.php
-    ├── css/admin.css
-    └── js/admin.js
+    ├── login.php
+    ├── index.php
+    ├── orders.php
+    ├── products.php
+    ├── customers.php
+    │
+    ├── _layout.php
+    ├── _lib.php
+    │
+    ├── css/
+    │   └── admin.css
+    │
+    └── js/
+        └── admin.js
 ```
 
 ---
 
-## How it works
+## How It Works
 
-**Placing an order**
-1. The cart lives in the browser (`localStorage`) and only sends product ids, sizes, colors and quantities.
-2. `place_order.php` checks the session and CSRF token, then **locks the product rows** inside a database transaction, checks the stock, takes the price from the database and adds the shipping fee itself.
-3. It saves the order and items, deducts the stock, stores the GCash receipt and commits. If anything fails, everything is rolled back.
-4. A COD order starts as "unpaid"; a GCash order starts as "payment under review" until an admin approves it.
+### Order Processing
 
-**Order lifecycle:** `pending → processing → shipped → completed` (or `cancelled`, which puts the stock back). A GCash order must be marked paid before it can be prepared or shipped, and completing a COD order marks it paid.
+1. The shopping cart stores selected products in the browser using `localStorage`. It sends product IDs, sizes, colors, and quantities during checkout.
+2. `place_order.php` validates the user's session and CSRF token before processing the transaction.
+3. The server locks the relevant product rows inside a database transaction and verifies stock availability.
+4. Product prices and shipping fees are retrieved and calculated on the server rather than trusted from browser-submitted values.
+5. The system creates the order and its associated items, deducts inventory, and stores the submitted GCash receipt when applicable.
+6. The database transaction is committed if all operations succeed. Otherwise, the transaction is rolled back.
 
-### Security notes
-- Prepared statements everywhere (no string-built SQL with user data)
-- Passwords stored with `password_hash()`; verification codes are stored hashed, expire after 10 minutes and are burned after 5 wrong tries
-- CSRF tokens and same-origin checks on state-changing requests
-- Sign-in throttling and no account-existence leak on "forgot password"
-- Prices, stock and shipping fees are never trusted from the browser
-- Uploads are checked by real file type and image content; GCash receipts live in a folder the web server blocks and are only served by `receipt.php` to the owner or an admin
-- Admin pages require `role = 'admin'`; locked accounts are signed out and cannot sign in or order
-- Output is escaped with `htmlspecialchars` to prevent XSS
+### Payment Processing
+
+**Cash on Delivery (COD)**
+
+- Orders are initially marked as unpaid.
+- Eligible customers can cancel unpaid COD orders.
+- Completing a COD order automatically marks its payment as paid.
+
+**GCash**
+
+- Customers submit their payment reference number and receipt screenshot.
+- The order remains under payment review until an administrator approves or rejects the submitted payment.
+- GCash payments must be approved before the order can proceed to preparation and shipping.
+
+### Order Lifecycle
+
+```text
+Pending
+   |
+   v
+Processing
+   |
+   v
+Shipped
+   |
+   v
+Completed
+```
+
+Orders can also be cancelled when eligible. Cancellation restores the corresponding product inventory.
 
 ---
 
-## Known limitations and ideas
+## Security & Validation
 
-- **No real payment gateway.** GCash payments are verified by hand from the receipt screenshot. A gateway such as PayMongo or HitPay would allow automatic confirmation through webhooks.
-- **No real e-mail.** Codes are logged locally; production would need SMTP or an e-mail service.
-- Orders require an account (no guest checkout).
-- Demo GCash orders have no receipt image attached.
-- Ideas: customer e-mail/SMS on status changes, product reviews, discount codes, order tracking numbers, automated tests.
+KROOKED implements several security practices to protect customer information, payment submissions, and administrative operations.
+
+- **Prepared Statements:** Uses MySQLi prepared statements to prevent SQL injection.
+- **Password Hashing:** Stores passwords using PHP's `password_hash()` and verifies them securely.
+- **Verification Code Protection:** Verification codes are hashed, expire after 10 minutes, and are invalidated after five incorrect attempts.
+- **CSRF Protection:** Uses CSRF tokens and same-origin checks for state-changing requests.
+- **Authentication Throttling:** Implements sign-in throttling to help prevent repeated unauthorized login attempts.
+- **Password Recovery Privacy:** Prevents account-existence disclosure during forgot-password requests.
+- **Server-Side Validation:** Product prices, stock quantities, and shipping fees are validated on the server.
+- **Secure File Uploads:** Checks uploaded files using their actual file type and image content.
+- **Private Payment Receipts:** GCash receipt screenshots are stored in a protected directory and served through `receipt.php` only to authorized owners or administrators.
+- **Role-Based Access Control:** Administrative pages require an authenticated account with the `admin` role.
+- **Account Restrictions:** Locked accounts are signed out and prevented from signing in or placing orders.
+- **Output Escaping:** Uses `htmlspecialchars()` to help prevent cross-site scripting (XSS).
 
 ---
 
-## Notes
+## Configurable Settings
 
-Made for learning and as a portfolio project. The demo passwords are public, so **change or remove them before putting the site anywhere public**. Product photos and branding belong to the original brand project.
+Several project settings can be adjusted depending on the store's requirements.
+
+| Setting | Location |
+|:---|:---|
+| Courier Shipping Fees | `SHIPPING_FEES` in `place_order.php` and courier options in `checkout.php` |
+| Maximum Quantity Per Item | `MAX_PER_ITEM` in `js/main.js` and validation in `place_order.php` |
+| Low-Stock Threshold | `LOW_STOCK_AT` in `admin/_lib.php` |
+| Brand Name and Social Links | Top section of `shared.php` |
+
+---
+
+## Known Limitations & Future Improvements
+
+Although KROOKED is a completed portfolio project, some features would require additional services or development before production deployment.
+
+- **Manual GCash Verification:** Payments are verified manually through submitted receipt screenshots. Integration with a payment gateway such as PayMongo or HitPay could automate payment confirmation through webhooks.
+- **Email Delivery:** Verification codes are logged locally during development. A production deployment requires SMTP or an external email delivery service.
+- **Account-Based Checkout:** Customers must create an account or sign in before placing orders. Guest checkout is not currently supported.
+- **Demo Payment Receipts:** Sample GCash orders do not include actual receipt images.
+- **Additional Improvements:** Potential enhancements include automated customer email and SMS notifications, product reviews, discount codes, order tracking numbers, and automated testing.
+
+---
+
+## Project Status
+
+![Completed](https://img.shields.io/badge/Project-Completed-brightgreen)
+
+**KROOKED is a completed project and portfolio piece.**
+
+Originally developed as a freshman-year college project, KROOKED was rebuilt from scratch to demonstrate improved full-stack development capabilities and a more complete e-commerce experience.
+
+The project showcases practical implementation of PHP backend development, MySQL database management, authentication, secure transaction processing, inventory management, responsive web design, and administrative operations.
+
+---
+
+## License & Credits
+
+This project was developed for educational purposes.
+
+Product images, branding, and other visual assets are associated with the original KROOKED clothing brand project.
